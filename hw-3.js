@@ -1,2 +1,2 @@
-let userName(`Елена`);
-console.log("Елена")
+let creatorName = "Елена";
+alert (creatorName);
